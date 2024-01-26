@@ -8,15 +8,19 @@ Battleship is a personal assistant for the hit board game Battleship. The purpos
 Team Name: MEHKMM INc.
 
 #### Ethan Hastings
+
 Front End UI Lead
 
 #### Mathew Managan
+
 Game Function Developer
 
 #### Marcus King
+
 Assistant Decision-Making Programmer
 
 #### Isaak Nijakowski
+
 Organization, Testing, and Documentation Lead
 
 ### Environment
