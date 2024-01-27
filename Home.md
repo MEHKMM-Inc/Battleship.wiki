@@ -1,29 +1,29 @@
 
-### Purpose
+## Purpose
 
 Battleship is a personal assistant for the hit board game Battleship. The purpose of this program is to give an estimate of where a user should fire in Battleship to ensure the greatest chance of getting a hit. This is done using a UI that allows the user to enter their current board state, in which they will then receive predictions for each square's chance of a hit.
 
-### Our Team
+## Our Team
 
 Team Name: MEHKMM INc.
 
-#### Ethan Hastings
+### **Ethan Hastings**
 
 Front End UI Lead
 
-#### Mathew Managan
+### **Mathew Managan**
 
 Game Function Developer
 
-#### Marcus King
+### **Marcus King**
 
 Assistant Decision-Making Programmer
 
-#### Isaak Nijakowski
+### **Isaak Nijakowski**
 
 Organization, Testing, and Documentation Lead
 
-### Environment
+## Environment
 
 Created using JDK 21.0.2 on Windows VSCode
 
@@ -31,4 +31,4 @@ Created using JDK 21.0.2 on Windows VSCode
 
 Unit Testing Standards
 
-#### Codebase
+### Codebase
