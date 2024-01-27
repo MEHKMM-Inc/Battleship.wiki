@@ -27,7 +27,7 @@ Organization, Testing, and Documentation Lead
 
 Created using JDK 21.0.2 on Windows VSCode
 
-Coding Standards
+[Coding Standards](https://github.com/MEHKMM-Inc/Battleship/wiki/Coding-Standards)
 
 Unit Testing Standards
 
